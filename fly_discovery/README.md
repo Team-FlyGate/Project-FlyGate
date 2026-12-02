@@ -210,6 +210,6 @@ cd fly_discovery/web && python3 -m http.server 8777      # http://localhost:8777
 - 수치를 바꿀 때는 `measurements/`의 원본과 대조합니다. 근거가 없으면 `미조회` 또는 `—`로 남기고 추정값을 채우지 않습니다.
 - 측정값을 다시 만들면 `web/scripts/sync-discovery.mjs`의 복사 목록에도 파일이 있는지 확인합니다.
 - `web/index.html`의 색·폰트·패널 토큰은 대시보드 `web/src/index.css`와 같은 값입니다. 한쪽을 바꾸면 다른 쪽도 같이 바꿉니다.
-- 푸터의 크레딧 줄은 라이선스 요구사항이므로 지우지 않습니다. 색·컴포넌트 토큰은 [FDDD](https://github.com/AwesomeZun/FDDD)(fly-connectome-template)에서 가져왔습니다.
+- 푸터의 크레딧 줄은 라이선스 요구사항이므로 지우지 않습니다. 색·컴포넌트 토큰은 [FDDD](https://github.com/dr-jun/FDDD)(fly-connectome-template)에서 가져왔습니다.
 
 원본은 [Geongyu/flygate](https://github.com/Geongyu/flygate)의 STEP 1 화면입니다.

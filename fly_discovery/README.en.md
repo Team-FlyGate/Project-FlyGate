@@ -219,6 +219,6 @@ cd fly_discovery/web && python3 -m http.server 8777      # http://localhost:8777
 - The color, font and panel tokens in `web/index.html` hold the same values as the dashboard's `web/src/index.css`.
   Change one and change the other too.
 - The credit line in the footer is a license requirement; do not remove it. The color and component tokens come from
-  [FDDD](https://github.com/AwesomeZun/FDDD) (fly-connectome-template).
+  [FDDD](https://github.com/dr-jun/FDDD) (fly-connectome-template).
 
 The original is the STEP 1 screen of [Geongyu/flygate](https://github.com/Geongyu/flygate).
