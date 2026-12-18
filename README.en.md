@@ -7,7 +7,7 @@
   <img src="docs/images/flygate-award-certificate_v1.0.0.jpg" width="49%" alt="NVIDIA Agentic AI Hackathon certificate — FlyGate">
 </p>
 
-[한국어](README.md) · **English**
+**English** · [한국어](README.ko.md)
 
 <p align="center">
   <a href="https://flygate.kr"><img src="docs/images/flygate-hero_v2.0.0.png" width="100%" alt="FlyGate — From molecule to patient, evidence before inference."></a>

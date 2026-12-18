@@ -1,350 +1,335 @@
 <p align="center">
-  <img src="docs/images/flygate-1st-place-banner_v2.0.0.jpg" width="100%" alt="1위 — NVIDIA Agentic AI Hackathon 2026 · Team FlyGate">
+  <img src="docs/images/flygate-1st-place-banner_v2.0.0.jpg" width="100%" alt="1st Place — NVIDIA Agentic AI Hackathon 2026 · Team FlyGate">
 </p>
-<p align="center"><strong>🏆 NVIDIA Agentic AI Hackathon 2026 결선 1위</strong></p>
+<p align="center"><strong>🏆 1st Place — NVIDIA Agentic AI Hackathon 2026 Finals</strong></p>
 <p align="center">
-  <img src="docs/images/flygate-award-1st-place_v1.0.0.jpg" width="49%" alt="NVIDIA Agentic AI Hackathon 1st Place 2026 수상 보드">
-  <img src="docs/images/flygate-award-certificate_v1.0.0.jpg" width="49%" alt="NVIDIA Agentic AI Hackathon 상장 — FlyGate">
+  <img src="docs/images/flygate-award-1st-place_v1.0.0.jpg" width="49%" alt="NVIDIA Agentic AI Hackathon 1st Place 2026 award board">
+  <img src="docs/images/flygate-award-certificate_v1.0.0.jpg" width="49%" alt="NVIDIA Agentic AI Hackathon certificate — FlyGate">
 </p>
 
-<p align="center">
-  <a href="https://gitreels.com/Team-FlyGate/Project-FlyGate"><img src="https://gitreels.com/Team-FlyGate/Project-FlyGate.webp" alt="Team-FlyGate/Project-FlyGate in 15 seconds" width="100%"></a>
-  <br>
-  <a href="https://gitreels.com"><img src="https://gitreels.com/badge.svg" alt="Made with GitReels" height="24"></a>
-</p>
-
-**한국어** · [English](README.en.md)
+**English** · [한국어](README.ko.md)
 
 <p align="center">
-  <a href="https://flygate.kr"><img src="docs/images/flygate-hero_v2.0.0.png" width="100%" alt="FlyGate — 분자에서 환자까지, 추론보다 근거가 먼저. Evidence before inference."></a>
+  <a href="https://flygate.kr"><img src="docs/images/flygate-hero_v2.0.0.png" width="100%" alt="FlyGate — From molecule to patient, evidence before inference."></a>
 </p>
 
-<p align="center"><strong>분자에서 환자까지, 추론보다 근거가 먼저. FlyGate.</strong></p>
+<p align="center"><strong>From molecule to patient, evidence before inference. FlyGate.</strong></p>
 <p align="center">NVIDIA Korea Agentic AI Hackathon 2026 · Team FlyGate</p>
 <p align="center">
-  <a href="https://flygate.kr"><strong>라이브 대시보드 ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://flygate.kr/showreel/FlyGate_showreel_v4.3.0.html">5분 소개 영상 ↗</a> &nbsp; · &nbsp;
-  <a href="docs/EVALUATION.md">평가 보고서</a> &nbsp; · &nbsp;
-  <a href="https://flygate.kr/#/glossary">용어 풀이 ↗</a> &nbsp; · &nbsp;
+  <a href="https://flygate.kr"><strong>Live dashboard ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://flygate.kr/showreel/FlyGate_showreel_v4.3.0-en.html">5-minute intro video ↗</a> &nbsp; · &nbsp;
+  <a href="docs/EVALUATION.md">Evaluation report (Korean)</a> &nbsp; · &nbsp;
+  <a href="https://flygate.kr/#/glossary">Glossary ↗</a> &nbsp; · &nbsp;
   <a href="#06--meet-the-team">Team</a> &nbsp; · &nbsp;
   <a href="#07--build--run">Quickstart</a>
 </p>
 
 <p align="center">
-  <a href="https://flygate.kr/showreel/FlyGate_intro_1min_v1.0.0.mp4"><img src="docs/images/flygate-intro-1min-preview_v1.0.0.webp" width="100%" alt="FlyGate 1분 소개 영상 미리보기 — 누르면 내레이션 영상(1분 9초)이 재생됩니다"></a>
+  <a href="https://flygate.kr/showreel/FlyGate_intro_1min_v1.0.0-en.mp4"><img src="docs/images/flygate-intro-1min-preview-en_v1.0.0.webp" width="100%" alt="FlyGate 1-minute intro video preview — click to play the narrated video (1:03)"></a>
 </p>
 <p align="center">
-  <a href="https://flygate.kr/showreel/FlyGate_intro_1min_v1.0.0.mp4"><strong>▶ 1분 소개 영상 보기 (1분 9초 · 내레이션)</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_intro_1min_v1.0.0.mp4">1080p MP4 내려받기</a> &nbsp; · &nbsp;
-  <a href="https://flygate.kr/showreel/FlyGate_intro_1min_vertical_v1.0.0.html">세로형(쇼츠 · 릴스) ↗</a>
+  <a href="https://flygate.kr/showreel/FlyGate_intro_1min_v1.0.0-en.mp4"><strong>▶ Watch the 1-minute intro video (1:03 · narrated)</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_intro_1min_v1.0.0-en.mp4">Download 1080p MP4</a> &nbsp; · &nbsp;
+  <a href="https://flygate.kr/showreel/FlyGate_intro_1min_vertical_v1.0.0-en.html">Vertical (Shorts · Reels) ↗</a>
 </p>
 
 <p align="center">
-  <a href="https://flygate.kr/showreel/FlyGate_showreel_v4.3.0.mp4"><strong>▶ 5분 소개 영상 보기 (내레이션)</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_showreel_v4.3.0.mp4">1080p MP4 내려받기</a>
+  <a href="https://flygate.kr/showreel/FlyGate_showreel_v4.3.0-en.mp4"><strong>▶ Watch the 5-minute intro video (narrated)</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_showreel_v4.3.0-en.mp4">Download 1080p MP4</a>
 </p>
 
 ---
 
 ## 01 / Two perspectives. One evidence trail.
 
-**FlyGate = FlyDiscovery + FlyVigilance.** 시판 전에는 후보 물질의 표적 결합을, 시판 후에는 허가 약물의 이상사례(약을 쓴 뒤 생긴 좋지 않은 일)를 살핍니다.
+**FlyGate = FlyDiscovery + FlyVigilance.** Before a drug reaches the market, FlyGate checks how candidate compounds bind their target; after approval, it watches the adverse events (anything harmful that happens after a patient takes a drug) reported for marketed drugs.
 
-데모에서는 이미 허가된 PARP1(DNA 손상을 고치는 단백질) 억제제 니라파립으로 시판 전 단계를 되짚어 재현하고, 같은 약의 실제 시판 후 보고로 이어서 보여 드립니다. 두 단계 모두 다른 표적과 약물에 그대로 씁니다.
+The demo uses niraparib, an already-approved inhibitor of PARP1 (a protein that repairs DNA damage). We retrace its pre-market stage and then follow the same drug into its real post-market reports. Both stages work unchanged for other targets and other drugs.
 
 | | |
 | --- | --- |
-| 라이브 대시보드 | https://flygate.kr |
-| 5분 소개 영상 v4.3 (내레이션, 5분 56초 · FlyGate Agent CLI를 실제 터미널 화면으로 강조) | [영상](https://flygate.kr/showreel/FlyGate_showreel_v4.3.0.mp4) · [웹(자막 · 용어 풀이)](https://flygate.kr/showreel/FlyGate_showreel_v4.3.0.html) · [1080p MP4](https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_showreel_v4.3.0.mp4) · [내레이션 대본](docs/SHOWREEL_SCRIPT_v4.3.0.md) |
-| 쇼릴 v3 (이전 판, 2분 9초) | [웹](https://flygate.kr/showreel/FlyGate_showreel_v3.0.0.html) · [MP4](https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v3.0/FlyGate_showreel_v3.0.0.mp4) |
-| 티저 (15초) | [웹](https://flygate.kr/showreel/FlyGate_teaser_15s_v1.1.0.html) · [MP4 가로 · 세로](https://github.com/Team-FlyGate/Project-FlyGate/releases/tag/teaser-v1.1) |
-| 에이전트 구성 (NemoClaw · OpenShell · OpenClaw: NVIDIA의 에이전트 배포 구성 · 정책 샌드박스 · 에이전트 실행 틀) | [docs/AGENT.md](docs/AGENT.md) · [agent/](agent/) |
-| 평가 보고서 | [docs/EVALUATION.md](docs/EVALUATION.md) |
-| 약사 검토 반영 내역 | [docs/PHARMACIST_REVIEW.md](docs/PHARMACIST_REVIEW.md) |
+| Live dashboard | https://flygate.kr |
+| 5-minute intro video v4.3 (narrated, English 4 min 47 s · Korean 5 min 56 s · features the FlyGate Agent CLI on a real terminal) | [Video (English)](https://flygate.kr/showreel/FlyGate_showreel_v4.3.0-en.mp4) · [Web (English, captions · glossary)](https://flygate.kr/showreel/FlyGate_showreel_v4.3.0-en.html) · [Web (Korean)](https://flygate.kr/showreel/FlyGate_showreel_v4.3.0.html) · [1080p MP4 (English)](https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_showreel_v4.3.0-en.mp4) · [1080p MP4 (Korean)](https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v4.3/FlyGate_showreel_v4.3.0.mp4) · [Narration script (English)](docs/SHOWREEL_SCRIPT_v4.3.0-en.md) |
+| Showreel v3 (earlier cut, 2 min 9 s, Korean) | [Web](https://flygate.kr/showreel/FlyGate_showreel_v3.0.0.html) · [MP4](https://github.com/Team-FlyGate/Project-FlyGate/releases/download/v3.0/FlyGate_showreel_v3.0.0.mp4) |
+| Teaser (15 s) | [Web](https://flygate.kr/showreel/FlyGate_teaser_15s_v1.1.0.html) · [MP4 landscape · portrait](https://github.com/Team-FlyGate/Project-FlyGate/releases/tag/teaser-v1.1) |
+| Agent setup (NemoClaw · OpenShell · OpenClaw: NVIDIA's agent deployment stack · policy sandbox · agent harness) | [docs/AGENT.md](docs/AGENT.md) · [agent/](agent/) |
+| Evaluation report (Korean) | [docs/EVALUATION.md](docs/EVALUATION.md) |
+| Pharmacist review log (Korean) | [docs/PHARMACIST_REVIEW.md](docs/PHARMACIST_REVIEW.md) |
 
-Project-FlyGate는 **NVIDIA 스킬 위에 구성한 에이전트 워크플로**입니다. build.nvidia.com NIM(NVIDIA 추론 마이크로서비스: AI 모델을 바로 호출해 쓸 수 있게 포장한 서비스), NVIDIA Agent Skills(에이전트 능력 패키지 규격), NemoClaw · OpenShell · OpenClaw를 씁니다.
-글을 써야 하는 일은 NVIDIA Nemotron(NVIDIA 언어 모델 계열)이 맡고, 확률만 필요한 판단에는 **비자기회귀(non-autoregressive) 판단 모델을 병용**합니다. 비자기회귀 판단 모델은 글을 한 글자씩 생성하지 않고 정해진 질문에 대한 확률을 한 번에 돌려주는 모델입니다. 이 조합으로 높은 속도와 통계적으로 유의한 개선을 얻었습니다.
+Project-FlyGate is an **agentic workflow built on NVIDIA Skills**. It uses build.nvidia.com NIM (NVIDIA Inference Microservices: AI models packaged so they can be called directly through a standard API), NVIDIA Agent Skills (a packaging standard for agent capabilities), and NemoClaw · OpenShell · OpenClaw.
+Tasks that require writing text go to NVIDIA Nemotron (NVIDIA's family of language models), while judgments that only need a probability are handled by **a non-autoregressive judgment model used alongside it**. A non-autoregressive judgment model does not generate text token by token; it returns the probabilities for a fixed set of questions in a single pass. This pairing delivers high speed and statistically significant improvements.
 
-<p align="center"><img src="docs/images/flygate-modules_v2.0.0.png" width="100%" alt="FlyDiscovery: 구조·결합·근거. FlyVigilance: 보고·신호·검토."></p>
-<p align="center"><sub>히어로와 모듈 아트는 AI 생성 개념 이미지이며, 실제 분자 구조나 임상 데이터를 나타내지 않습니다.</sub></p>
+<p align="center"><img src="docs/images/flygate-modules_v2.0.0.png" width="100%" alt="FlyDiscovery: structure, binding, evidence. FlyVigilance: reports, signals, review."></p>
+<p align="center"><sub>The hero and module art are AI-generated concept images and do not depict real molecular structures or clinical data.</sub></p>
 
-| 단계 | 이름 | 하는 일 |
+| Step | Name | What it does |
 | --- | --- | --- |
-| STEP 1 · 시판 전 | **FlyDiscovery** | 후보 물질을 NVIDIA BioNeMo NIM(구조생물학·신약 탐색 모델 모음)으로 표적(약이 붙어 작용하는 단백질) 구조 예측 → 도킹(약물 분자가 결합 자리에 붙는 모양을 계산으로 맞춰 보는 일) → 친화도(약물이 표적에 붙는 세기)까지 평가하고, 근거를 넘는 주장을 반려합니다(데모: 니라파립 · PARP1, 대조 약물 2종, 친화도 벤치마크 39종) |
-| STEP 2 · 시판 후 | **FlyVigilance** | FAERS(미국 식품의약국 FDA의 이상사례 보고 시스템) 이상사례(약물 2,563종의 SDR 표. SDR은 불균형 보고 신호로, 특정 약·이상반응 조합이 다른 약보다 유난히 많이 보고되는 통계 신호입니다)를 한 건씩 분류(트리아지: 급한 정도를 가려 처리 경로를 정하는 첫 단계)하고, SDR·라벨(허가사항: 규제기관이 허가한 약의 공식 설명서)·문헌으로 PV(약물감시) 분류(라벨 상태 × SDR로 매긴 검토 우선순위)를 매기고, 사람 검토 대기열과 신속보고(중요한 사례를 정해진 기한 안에 규제기관에 보고하는 의무) 기한을 만듭니다 |
+| STEP 1 · Pre-market | **FlyDiscovery** | Evaluates candidate compounds with NVIDIA BioNeMo NIM (a suite of structural biology and drug discovery models): target (the protein a drug binds to act on) structure prediction → docking (computationally fitting how a drug molecule sits in the binding site) → affinity (how strongly the drug binds the target). It rejects claims that go beyond the evidence (demo: niraparib · PARP1, two comparator drugs, a 39-compound affinity benchmark) |
+| STEP 2 · Post-market | **FlyVigilance** | Triages adverse event reports from FAERS (the U.S. Food and Drug Administration's Adverse Event Reporting System) one case at a time (triage: the first step that sorts cases by urgency and assigns a handling route), backed by an SDR table covering 2,563 drugs (SDR, signal of disproportionate reporting: a statistical signal that a drug–reaction pair is reported unusually often compared with other drugs). It assigns a PV (pharmacovigilance) class (a review priority set by label status × SDR) using SDRs, the label (the official prescribing information approved by the regulator) and the literature, and builds a human review queue with expedited reporting deadlines (the obligation to report important cases to the regulator within a fixed window) |
 
 ## 02 / Measured, not assumed.
 
-평가 질문, 측정값, 데이터 범위를 함께 제시합니다. 상세 조건과 재현 절차는 [평가 보고서](docs/EVALUATION.md)를 참고하세요.
+Each evaluation question is shown with its measured result and data scope. Detailed conditions and reproduction steps are in the [evaluation report (Korean)](docs/EVALUATION.md).
 
-| 질문 | 결과 | 데이터 |
+| Question | Result | Data |
 | --- | --- | --- |
-| 중대 사례를 놓치지 않으면서 사람 일을 줄이는가 | 결과 코드(보고에 붙은 사망·입원 등 결과 표시)를 가린 채로 중대 사례(사망·생명 위협·입원·장애처럼 결과가 심각한 사례) **247/250**이 검토에 닿았습니다(모델 단독 질문 하나 234/250, McNemar(짝지은 비교 검정) p(우연히 이만한 차이가 나올 확률) = 0.0044). 사람 우선 업무량은 **138건**으로 질문 하나(302건)의 절반 아래입니다(p = 3.6×10⁻⁴⁸) | 실제 FAERS 440건 |
-| 빠른가 | 규제 용어로 나눈 7문항 판단이 한 번 호출에 **296 ms**입니다. 같은 문항을 자기회귀 생성(앞 글자를 보고 한 글자씩 이어 쓰는 방식)으로 풀면 2,286 ms입니다 | 같은 사례 27건 |
-| 공인된 약물–이상반응 연관을 알아보는가 | FlyVigilance 지식 기반 판별(약·반응 이름을 보고 공인된 연관인지 판단) AUC(판별 정확도: 0.5는 무작위, 1은 완벽) **0.960**(OMOP), **0.983**(EU-ADR)으로 최고 통계 지표(0.815, 0.919)보다 유의하게 높습니다 | 공개 참조 세트(OMOP · EU-ADR: 정답을 미리 정해 둔 평가용 목록) 480쌍 |
-| 라벨에 적힌 반응을 불균형 지표가 잡는가 (파일럿) | 라벨 기재 참조 세트 64,796쌍에서 Evans 규칙(고전적 불균형 판정 기준) 민감도(실제 양성 중 잡아낸 비율) **0.30**, 하한 지표(ROR₀₂₅ 보고 오즈비 하한 · IC₀₂₅ 정보 성분 하한) AUC **0.62~0.63**입니다. 라벨 기재 쌍의 절반 넘게에 SDR이 서지 않습니다([평가 1-6](docs/EVALUATION.md#1-6-sider-라벨-기재-참조-세트-파일럿-하네스-저장소)) | SIDER 4.1(약 라벨 부작용 공개 데이터베이스) 약 31종 · 팀 선행 저장소 |
-| 기전 근거가 라벨 기재를 가르는가 (파일럿) | Open Targets(표적-질환 연관 공개 데이터베이스) 표적-질환 연관 점수 AUC **0.559**(귀무 0.532: 정답을 무작위로 섞었을 때의 기준값)로, 같은 행의 불균형 지표(0.570~0.679)보다 낮습니다. 평가 행의 68.4%가 0점입니다([평가 7](docs/EVALUATION.md#7-기전-타당성-축-파일럿-open-targets)) | Open Targets 26.09 · 17,472쌍 |
-| 라벨이 바뀌기 전에 알 수 있었는가 | 2013년 이전 보고만으로 그해 라벨 변경 57건 중 **21건**에 SDR이 섰고, 오경보는 음성 70건 중 **1건**입니다(PPV(양성 예측도: 양성 판정 중 실제 양성의 비율) **0.95**) | 구형 AERS(2012년까지 쓰던 FAERS 이전 시스템) 2004–2012 |
-| 과잉해석(근거가 허락하는 범위를 넘는 결론)을 막는가 | 일부러 넣은 틀린 주장 **31/31**을 반려했고, 정상 주장 6/6은 통과했습니다. 공식 스킬 `nemotron-policy-generator`로 만든 PV 정책을 Nemotron 3.5 Content Safety(NVIDIA 안전 판정 모델)에 넣자 가드 층만으로 PRR(비례 보고 비) 인과 단정 **7/7**, 없는 발생률 **8/8**을 잡습니다(기본 가드 0/7, 0/8) | 실제 중대 사례 8건 · 평가 문장 50건 |
-| 문헌을 제대로 읽는가 | 연구 설계 판정이 MEDLINE(의학 논문 색인 데이터베이스) 색인과 **92.0%** 일치합니다. NVIDIA Nemotron 리랭커(검색 결과를 관련도 순으로 다시 줄 세우는 모델)로 후보를 재정렬하자 읽는 6편 중 관련 문헌 비율이 **0.65 → 0.85**로 올랐습니다(21쌍 개선, 0쌍 악화) | PubMed(의학 논문 검색 서비스) 598편 · 30쌍 575편 |
-| 시판 전 예측이 믿을 만한가 | OpenFold3(단백질–약물 복합체 구조 예측 모델) PARP1 구조 CA RMSD(실험으로 푼 결정 구조와의 거리, 작을수록 정확하며 1 Å은 0.1 나노미터) **1.0 Å**, DiffDock(약물 결합 자세 예측 모델) 재도킹(결정 구조에서 원래 약물을 빼고 다시 도킹해 제자리를 찾는지 보는 대조 실험) **0.71 Å**, Boltz-2(결합 세기 예측 모델) 친화도 Spearman(순위 상관, 1이면 순위가 완전히 같음) **0.767** | 4R6E(PARP1–니라파립 결정 구조의 PDB 번호), ChEMBL(화합물 실험 활성값 공개 데이터베이스) 39종 |
+| Does it cut human workload without missing serious cases? | With outcome codes (the death, hospitalization and similar flags attached to a report) hidden, **247/250** serious cases (cases with severe outcomes such as death, life threat, hospitalization or disability) reached review (a single model question alone: 234/250; McNemar test (a paired comparison test) p (the probability of a difference this large arising by chance) = 0.0044). Human-priority workload was **138 cases**, less than half of the single-question approach (302) (p = 3.6×10⁻⁴⁸) | 440 real FAERS cases |
+| Is it fast? | A 7-question judgment framed in regulatory terms takes **296 ms** in a single call. Solving the same questions with autoregressive generation (writing one token at a time, each conditioned on the previous ones) takes 2,286 ms | The same 27 cases |
+| Does it recognize established drug–adverse reaction associations? | FlyVigilance's knowledge-based discrimination (judging from drug and reaction names whether an association is established) reaches AUC (area under the ROC curve, a discrimination score where 0.5 is random and 1 is perfect) **0.960** (OMOP) and **0.983** (EU-ADR), significantly above the best statistical metrics (0.815, 0.919) | Public reference sets (OMOP · EU-ADR: evaluation lists with predefined ground truth), 480 pairs |
+| Do disproportionality metrics catch labeled reactions? (pilot) | On a 64,796-pair reference set of labeled reactions, the Evans rule (a classic disproportionality threshold) has sensitivity (the share of true positives it catches) of **0.30**, and the lower-bound metrics (ROR₀₂₅, the lower bound of the reporting odds ratio · IC₀₂₅, the lower bound of the information component) reach AUC **0.62–0.63**. More than half of the labeled pairs never raise an SDR ([Evaluation 1-6, Korean](docs/EVALUATION.md#1-6-sider-라벨-기재-참조-세트-파일럿-하네스-저장소)) | SIDER 4.1 (a public database of side effects from drug labels), about 31 drugs · team's prior repository |
+| Does mechanistic evidence separate labeled from unlabeled reactions? (pilot) | The Open Targets (a public target–disease association database) target–disease association score reaches AUC **0.559** (null 0.532: the baseline when labels are shuffled at random), lower than the disproportionality metrics on the same rows (0.570–0.679). 68.4% of evaluated rows score zero ([Evaluation 7, Korean](docs/EVALUATION.md#7-기전-타당성-축-파일럿-open-targets)) | Open Targets 26.09 · 17,472 pairs |
+| Could we have known before the label changed? | Using only reports filed before 2013, an SDR appeared for **21** of the 57 label changes made that year, with **1** false alarm among 70 negatives (PPV (positive predictive value: the share of positive calls that are truly positive) **0.95**) | Legacy AERS (the pre-FAERS system used through 2012), 2004–2012 |
+| Does it block overinterpretation (conclusions that go beyond what the evidence allows)? | It rejected **31/31** deliberately planted false claims and passed 6/6 valid ones. When a PV policy built with the official skill `nemotron-policy-generator` is loaded into Nemotron 3.5 Content Safety (NVIDIA's safety classification model), the guard layer alone catches **7/7** causal claims drawn from the PRR (proportional reporting ratio) and **8/8** fabricated incidence rates (default guard: 0/7, 0/8) | 8 real serious cases · 50 evaluation sentences |
+| Does it read the literature correctly? | Study-design classification agrees with MEDLINE (the index database of biomedical literature) indexing **92.0%** of the time. Reordering candidates with the NVIDIA Nemotron reranker (a model that re-sorts search results by relevance) raised the share of relevant papers among the six it reads from **0.65 → 0.85** (21 pairs improved, 0 worse) | 598 PubMed (biomedical literature search service) papers · 575 papers in 30 pairs |
+| Are the pre-market predictions trustworthy? | OpenFold3 (a protein–ligand complex structure prediction model) PARP1 structure CA RMSD (root-mean-square deviation from the experimentally solved crystal structure; smaller is more accurate, and 1 Å is 0.1 nanometer) **1.0 Å**; DiffDock (a binding-pose prediction model) redocking (a control experiment that removes the original drug from the crystal structure and docks it again to see if it finds its place) **0.71 Å**; Boltz-2 (a binding-affinity prediction model) affinity Spearman (rank correlation, where 1 means identical ordering) **0.767** | 4R6E (the PDB ID of the PARP1–niraparib crystal structure), 39 compounds from ChEMBL (a public database of experimental compound activities) |
 
-### 심사 기준별 요약
+### Summary by judging criterion
 
-| 심사 기준 | Project-FlyGate의 근거 |
+| Judging criterion | Evidence from Project-FlyGate |
 | --- | --- |
-| **NVIDIA Agent 기술 활용 심도** | Nemotron 3 Super · Ultra · Lightning(System-2 평가, 서식 구조화. System-2는 필요한 사례만 올려 근거를 모아 천천히 따져 보는 숙고 단계입니다), Safety Guard 8B v3(NVIDIA 안전 판정 모델) + Nemotron 3.5 Content Safety(PV 정책), Nemotron 리랭커, BioNeMo NIM 4종. 공식 NVIDIA Agent Skills 4개를 실제 파이프라인에 적용했습니다. OpenClaw 에이전트를 OpenShell 샌드박스(외부와 격리된 실행 공간)에 올려 스모크(기본 동작 점검) 20/20, 하트비트(정기 자가 점검)와 cron(예약 실행)까지 확인했습니다(NemoClaw 과정 01a–04c 대응표: [docs/AGENT.md](docs/AGENT.md)) |
-| **실용성 · 산업 가치 · 혁신성** | 분기 42만 건 FAERS 보고를 사람 우선 · System-2 · 추가정보 요청 · 모니터링으로 나눕니다. 결과 코드를 가린 채로 중대 사례 247/250이 검토에 닿고, 사람 업무량은 302건에서 138건으로 줄었습니다. 미국·한국 15일 규정 모드와 한국형 인과성(약이 반응을 일으켰을 가능성) 평가를 갖췄고, 현업 약사 검토 15개 항목을 반영했습니다 |
-| **완성도** | 라이브 대시보드와 API(프로그램끼리 요청과 응답을 주고받는 창구), 실제 FAERS 55개 분기 웨어하우스(분석용으로 정리한 데이터베이스), 공개 참조 세트 3종 검증, 오프라인 테스트 147개, 재현 스크립트, 쇼릴 v3를 갖췄습니다 |
-| **커스터마이징 · 독창성** | 판단은 비자기회귀 모델(7문항 296 ms), 글쓰기는 Nemotron으로 나눴습니다. 과잉해석 13규칙 크리틱(근거를 넘는 주장을 반려하는 검사 단계)과 약물감시 전용 가드 정책을 두고, 시판 전 결합 예측과 시판 후 감시를 한 에이전트로 이었습니다 |
+| **Depth of NVIDIA agent technology use** | Nemotron 3 Super · Ultra · Lightning (System-2 assessment and form structuring; System-2 is the deliberative stage that escalates only the cases that need it and weighs the gathered evidence slowly), Safety Guard 8B v3 (NVIDIA's safety classification model) + Nemotron 3.5 Content Safety (PV policy), the Nemotron reranker, and four BioNeMo NIMs. Four official NVIDIA Agent Skills are applied in the real pipeline. The OpenClaw agent runs inside an OpenShell sandbox (an execution space isolated from the outside), verified by a smoke test (basic operation check) at 20/20, plus heartbeat (periodic self-check) and cron (scheduled execution) (mapping to NemoClaw course modules 01a–04c: [docs/AGENT.md](docs/AGENT.md)) |
+| **Practicality · industry value · innovation** | It routes 420,000 FAERS reports per quarter into human priority · System-2 · request for more information · monitoring. With outcome codes hidden, 247/250 serious cases reach review, and human workload drops from 302 to 138 cases. It supports U.S. and Korean 15-day rule modes and the Korean causality assessment (how likely it is that the drug caused the reaction), and incorporates 15 review items from a practicing pharmacist |
+| **Completeness** | A live dashboard and API (the interface through which programs exchange requests and responses), a real FAERS warehouse (a database organized for analysis) spanning 55 quarters, validation on three public reference sets, 147 offline tests, reproduction scripts, and showreel v3 |
+| **Customization · originality** | Judgment is handled by a non-autoregressive model (7 questions in 296 ms) and writing by Nemotron. A 13-rule overinterpretation critic (a checking stage that rejects claims beyond the evidence) and a pharmacovigilance-specific guard policy are in place, and pre-market binding prediction and post-market surveillance are joined in a single agent |
 
 ## 03 / Why FlyGate
 
-약물 안전성 검토자는 흩어진 근거를 모아 판단을 씁니다. 도킹 점수, 참조 친화도, 허가 라벨, 이상사례 보고, 문헌입니다.
-- **양**: FAERS에는 한 분기에 42만 건이 넘는 보고가 들어옵니다(2026Q2 422,459건).
-- **배분**: 질문 하나로 선별하면 중대 사례를 놓치지 않으려고 사람에게 과하게 넘기거나, 중대 사례가 아무도 보지 않는 자동 큐에 남습니다.
-- **과잉해석**: 숫자와 출처가 다 맞는데 결론만 근거를 넘는 주장이 있습니다. 서로 다른 단백질의 도킹 점수로 선택성(원하는 표적에만 붙는 정도)을 말하거나, 불균형 지표(PRR)를 인과로 읽는 식입니다. 형식 검사로는 걸러지지 않습니다.
+Drug safety reviewers gather scattered evidence and write a judgment: docking scores, reference affinities, approved labels, adverse event reports and the literature.
+- **Volume**: FAERS receives more than 420,000 reports per quarter (422,459 in 2026Q2).
+- **Allocation**: Screening with a single question either over-routes cases to humans to avoid missing serious ones, or leaves serious cases in an automated queue that no one reads.
+- **Overinterpretation**: Some claims have every number and source right, yet the conclusion goes beyond the evidence — for example, inferring selectivity (how exclusively a drug binds the intended target) from docking scores on different proteins, or reading a disproportionality metric (PRR) as causation. Format checks do not catch these.
 
-### 두 단계, 하나의 에이전트
+### Two stages, one agent
 
-단계는 둘, 에이전트는 하나입니다. **NVIDIA NemoClaw** 기반 배포 구성에서 **OpenClaw**가 에이전트로 실행되고, **NVIDIA OpenShell**이 파일·네트워크 접근 정책과 샌드박스 격리를 담당합니다. 에이전트는 `flygate` CLI(명령줄 인터페이스)를 통해 두 모듈을 실행합니다.
+Two stages, one agent. In a deployment built on **NVIDIA NemoClaw**, **OpenClaw** runs as the agent and **NVIDIA OpenShell** enforces file and network access policies and sandbox isolation. The agent runs both modules through the `flygate` CLI (command-line interface).
 
-<a href="docs/images/flygate-architecture_v2.1.0.png"><img src="docs/images/flygate-architecture_v2.1.0.png" width="100%" alt="NVIDIA NemoClaw 기반 구성에서 OpenShell 안의 OpenClaw 에이전트가 flygate CLI를 통해 FlyDiscovery와 FlyVigilance를 실행합니다. 근거 ID, 수치, 해석·안전성 검증을 거쳐 사람이 검토합니다."></a>
+<a href="docs/images/flygate-architecture_v2.1.0.png"><img src="docs/images/flygate-architecture_v2.1.0.png" width="100%" alt="In an NVIDIA NemoClaw-based setup, the OpenClaw agent inside OpenShell runs FlyDiscovery and FlyVigilance through the flygate CLI. Outputs pass evidence ID, numeric, interpretation and safety checks before human review."></a>
 
-<sub>핵심 처리 경로를 요약한 구조도입니다. 모든 사례에 모델을 호출하지 않으며, 규칙과 결정 정책이 사람 우선·System-2·추가정보 요청·모니터링으로 경로를 나눕니다.</sub>
+<sub>A summary of the core processing path. The model is not called for every case; rules and the decision policy route cases to human priority · System-2 · request for more information · monitoring.</sub>
 
-- **FlyDiscovery:** PARP1 서열 → MSA-Search(상동 서열 정렬: 진화적으로 닮은 단백질 서열을 모아 줄 맞추는 단계) → OpenFold3 구조 → DiffDock 포즈(약물 분자의 위치와 자세) → Boltz-2 친화도 → 전통 기준 채점 → 크리틱 3단.
-- **FlyVigilance:** FAERS 사례 → ICH(의약품 국제조화위원회) 최소 4요소(보고자 · 환자 · 의심 약 · 이상사례) 확인 → FDA 라벨 원문 조회 → 7문항 판단 → 결정 정책(확률을 행동과 기한으로 바꾸는 규칙표)과 EMA(유럽의약품청) DME(EMA가 지정한 특별 주의 이상사례) 안전망. 필요한 사례만 Nemotron 평가와 크리틱·Safety Guard로 보냅니다.
-- **공통 사례:** 니라파립의 시판 전 예측을 시판 후 근거와 연결합니다. 보고서의 판정과 제출은 사람이 담당합니다.
+- **FlyDiscovery:** PARP1 sequence → MSA-Search (multiple sequence alignment: collecting and aligning evolutionarily related protein sequences) → OpenFold3 structure → DiffDock pose (the position and orientation of the drug molecule) → Boltz-2 affinity → conventional-criteria scoring → three-stage critic.
+- **FlyVigilance:** FAERS case → check of the ICH (International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use) four minimum elements (reporter · patient · suspect drug · adverse event) → lookup of the FDA label text → 7-question judgment → decision policy (a rule table that turns probabilities into actions and deadlines) with the EMA (European Medicines Agency) DME (Designated Medical Events: adverse events EMA flags for special attention) safety net. Only the cases that need it are sent to Nemotron assessment, the critic and Safety Guard.
+- **Shared case:** Niraparib's pre-market predictions are linked to its post-market evidence. Humans make the final call on reports and submit them.
 
-| 부품 | 하는 일 | 모델 |
+| Component | What it does | Model |
 | --- | --- | --- |
-| 규칙 게이트 | ICH 최소 4요소, 결과 코드, 약물 역할처럼 규칙으로 되는 일은 모델에 묻지 않습니다 | 없음 |
-| 라벨 원문 조회 | 반응이 FDA 허가 라벨 어느 절에 있는지(박스 경고: 라벨 맨 위의 가장 강한 경고 · 경고 · 임상시험 · 시판 후)를 원문으로 정합니다. 금기(쓰면 안 되는 조건)·적응증(약을 쓰도록 허가된 질환) 문맥은 기재로 세지 않습니다 | 없음 |
-| 반사 판단 | 중대성 · 예측성(라벨에 이미 적힌 반응인지 여부) · 인과 가능성 등 7문항을 한 번에 확률로 받습니다 | 비자기회귀 판단 모델 |
-| 결정 정책 | 확률을 행동과 기한으로 바꿉니다. 미국(중대 + 예상하지 못함)과 한국(중대한 약물이상반응) 15일 규정 모드를 둡니다 | 없음 |
-| SDR 통계 | PRR · ROR(보고 오즈비) · IC₀₂₅와 3중 기준(Evans 기준 · ROR₀₂₅ > 1 · IC₀₂₅ > 0을 모두 넘는 경우)을 SQL(데이터베이스 질의 언어)로 계산합니다. 모델은 숫자를 바꾸지 못합니다 | 없음 |
-| PV 분류 | 라벨 상태 × SDR로 검토 우선순위를 매기고, 박스 경고 · DME · 보고 편향(소송·언론 등으로 특정 보고가 몰려 통계가 부풀려지는 현상) 표시를 붙입니다 | 없음 |
-| 지식 기반 판별 | 약·반응 이름으로 공인된 연관인지 확률을 줍니다(참고 축) | 비자기회귀 판단 모델 |
-| 문헌 읽기 | PubMed 초록이 그 반응을 실제로 다루는지 먼저 묻고, 설계별 항목을 읽습니다 | 비자기회귀 판단 모델 |
-| System-2 평가 | 승격된 사례만 근거 ID(주장이 기댄 자료의 고유 식별자)를 붙여 평가 메모를 씁니다 | NVIDIA Nemotron 3 Super |
-| 크리틱 3단 | ① 근거 ID 실재 ② 숫자 오라클(문장 속 숫자를 원래 수치와 대조하는 검사) ③ 과잉해석 13규칙 + 안전 가드 | 판단 모델, NVIDIA Nemotron Safety Guard |
-| 사람 승인 | 보고서를 밖으로 보내는 경로는 없습니다. 판정과 제출은 사람이 합니다 | – |
+| Rule gate | Anything rules can decide — ICH four minimum elements, outcome codes, drug role — is never sent to a model | None |
+| Label text lookup | Determines from the source text which section of the FDA-approved label mentions the reaction (boxed warning: the strongest warning at the top of the label · warnings · clinical trials · postmarketing). Mentions in contraindication (conditions where the drug must not be used) or indication (the diseases the drug is approved for) context are not counted as labeled | None |
+| Reflex judgment | Returns probabilities for seven questions at once, including seriousness · expectedness (whether the reaction is already listed on the label) · causal possibility | Non-autoregressive judgment model |
+| Decision policy | Turns probabilities into actions and deadlines. Provides U.S. (serious + unexpected) and Korean (serious adverse drug reaction) 15-day rule modes | None |
+| SDR statistics | Computes PRR · ROR (reporting odds ratio) · IC₀₂₅ and the triple criterion (passing all of the Evans criteria · ROR₀₂₅ > 1 · IC₀₂₅ > 0) in SQL (the database query language). The model cannot change the numbers | None |
+| PV class | Sets review priority by label status × SDR and adds flags for boxed warning · DME · reporting bias (statistics inflated because litigation, media coverage and the like concentrate certain reports) | None |
+| Knowledge-based discrimination | Gives the probability that a drug–reaction name pair is an established association (reference axis) | Non-autoregressive judgment model |
+| Literature reading | First asks whether a PubMed abstract actually addresses the reaction, then reads design-specific items | Non-autoregressive judgment model |
+| System-2 assessment | Writes assessment memos only for escalated cases, attaching evidence IDs (unique identifiers of the sources a claim relies on) | NVIDIA Nemotron 3 Super |
+| Three-stage critic | ① evidence IDs exist ② numeric oracle (checks the numbers in a sentence against the source values) ③ 13 overinterpretation rules + safety guard | Judgment model, NVIDIA Nemotron Safety Guard |
+| Human approval | There is no path that sends a report outside. Humans make the final call and submit | – |
 
-상세 구조는 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), 에이전트 배치는 [docs/AGENT.md](docs/AGENT.md)에 있습니다.
+Detailed architecture is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), and the agent deployment in [docs/AGENT.md](docs/AGENT.md).
 
 ## 04 / Built with NVIDIA
 
-| 기술 | 어디에 | 비고 |
+| Technology | Where | Notes |
 | --- | --- | --- |
-| **NVIDIA Nemotron 3 Super 120B** (`nvidia/nemotron-3-super-120b-a12b`) | System-2 평가 메모, 국내 보고 서식 구조화, FlyDiscovery 크리틱 판정 | Ultra 550B → 3.5 Lightning 30B 폴백(주 모델이 응답하지 않을 때의 대체 경로) 사슬, NIM JSON(구조화된 텍스트 데이터 형식) 모드 |
-| **NVIDIA Nemotron Safety Guard 8B v3** + **Nemotron 3.5 Content Safety (PV 정책)** | 메모의 주장마다 두 가드를 동시에 돌려 치료 조언, PRR 인과 단정, 자발 보고로 낸 발생률, 재식별 시도를 반려 | PV 정책은 공식 스킬 `nemotron-policy-generator`로 생성해 `custom_policy`로 전달, 평가 50건 정확도 0.58 → 0.84 |
-| **NVIDIA Nemotron 리랭커** (`llama-nemotron-rerank-vl-1b-v2`) | 문헌 읽기 전 PubMed 후보 20편 재정렬 | 공식 스킬 `nemotron-retrieval-recipes` 기준, 추가 지연 중앙값 0.57초 |
-| **NVIDIA BioNeMo NIM** | MSA-Search → OpenFold3 → DiffDock → Boltz-2 | 공식 스킬 `bionemo-msa-structure-prediction-pipeline` 규격 |
-| **NVIDIA Agent Skills** ([NVIDIA/skills](https://github.com/NVIDIA/skills)) | 우리 역량 11개를 공식 규격의 [skills/*/SKILL.md](skills/)와 스킬 카드로 패키징하고, 공식 스킬 `bionemo-msa-structure-prediction-pipeline` · `nemotron-policy-generator` · `nemotron-retrieval-recipes` · `skill-card-generator`를 실제로 적용 | 목록: [skills/README.md](skills/README.md) |
-| **NemoClaw · OpenShell · OpenClaw** | OpenClaw 작업 공간(SOUL · AGENTS · TOOLS · HEARTBEAT), deny-by-default(밖으로 나가는 연결을 기본으로 모두 막고 목록에 적은 곳만 여는 방식) 네트워크 정책, Landlock(리눅스의 파일 경로 접근 제한 기능) 파일 시스템, 비루트(관리자 권한 없는) 실행 | [agent/policy/flygate.yaml](agent/policy/flygate.yaml), 실제 OpenShell 샌드박스 스모크 **20/20** 통과 [agent/evidence/](agent/evidence/) |
+| **NVIDIA Nemotron 3 Super 120B** (`nvidia/nemotron-3-super-120b-a12b`) | System-2 assessment memos, structuring of Korean domestic report forms, FlyDiscovery critic verdicts | Ultra 550B → 3.5 Lightning 30B fallback chain (the backup path when the primary model does not respond), NIM JSON (a structured text data format) mode |
+| **NVIDIA Nemotron Safety Guard 8B v3** + **Nemotron 3.5 Content Safety (PV policy)** | Runs both guards in parallel on every claim in a memo to reject treatment advice, causal claims drawn from the PRR, incidence rates derived from spontaneous reports, and re-identification attempts | The PV policy is generated with the official skill `nemotron-policy-generator` and passed as `custom_policy`; accuracy on 50 evaluation items 0.58 → 0.84 |
+| **NVIDIA Nemotron reranker** (`llama-nemotron-rerank-vl-1b-v2`) | Reorders 20 PubMed candidates before literature reading | Follows the official skill `nemotron-retrieval-recipes`; median added latency 0.57 s |
+| **NVIDIA BioNeMo NIM** | MSA-Search → OpenFold3 → DiffDock → Boltz-2 | Follows the official skill `bionemo-msa-structure-prediction-pipeline` specification |
+| **NVIDIA Agent Skills** ([NVIDIA/skills](https://github.com/NVIDIA/skills)) | Packages our 11 capabilities as [skills/*/SKILL.md](skills/) files and skill cards in the official format, and applies the official skills `bionemo-msa-structure-prediction-pipeline` · `nemotron-policy-generator` · `nemotron-retrieval-recipes` · `skill-card-generator` in practice | List: [skills/README.md](skills/README.md) |
+| **NemoClaw · OpenShell · OpenClaw** | OpenClaw workspace (SOUL · AGENTS · TOOLS · HEARTBEAT), a deny-by-default network policy (all outbound connections blocked by default, with only listed destinations allowed), a Landlock (a Linux feature that restricts file path access) file system, non-root (no administrator privileges) execution | [agent/policy/flygate.yaml](agent/policy/flygate.yaml), real OpenShell sandbox smoke test passed **20/20** [agent/evidence/](agent/evidence/) |
 
-비자기회귀 판단 모델로는 TypeSafe AI의 Jev를 FlyVigilance 안에서 씁니다.
+For the non-autoregressive judgment model, FlyVigilance uses Jev by TypeSafe AI.
 
-### 증거 대응표 · NVIDIA 호출 로그
+### Evidence map · NVIDIA call log
 
-NVIDIA 기술마다 코드, 실행 화면, 아키텍처 그림, 실제 호출 기록을 잇습니다. 2026-09-28에 모델·엔드포인트마다 한 번씩 실제로 불러 요청 ID(`NVCF-REQID`, NVIDIA 서버가 호출마다 붙이는 접수 번호)를 남겼습니다. 기록에는 API 키와 프롬프트를 남기지 않고 메타데이터만 남깁니다. 표 전체와 이전 실측 56건은 [docs/NVIDIA_CALL_LOG_v1.0.0.md](docs/NVIDIA_CALL_LOG_v1.0.0.md), 화면은 [#/calls](https://flygate.kr/#/calls)에 있습니다.
+Each NVIDIA technology is linked to its code, its screen in the running app, the architecture diagram and a real call record. On 2026-09-28 we called every model and endpoint once for real and kept the request ID (`NVCF-REQID`, the receipt number NVIDIA's servers attach to each call). The log keeps only metadata, never API keys or prompts. The full table and 56 earlier measured calls are in [docs/NVIDIA_CALL_LOG_v1.0.0.md](docs/NVIDIA_CALL_LOG_v1.0.0.md), and the screen is at [#/calls](https://flygate.kr/#/calls).
 
-| NVIDIA 기술 | 코드 | 실행 화면 | 아키텍처 그림 | 호출 기록 (상태 · 지연 · 요청 ID 앞 8자리) |
+| NVIDIA technology | Code | Screen | Architecture diagram | Call record (status · latency · first 8 characters of request ID) |
 | --- | --- | --- | --- | --- |
-| Nemotron 3 Super · Ultra · 3.5 Lightning | `api/_fv/assess.py:assess`, `kr.py:intake` → `clients.py:nim_chat` | `#/triage`, `#/korea` | [flygate-architecture_v2.1.0.png](docs/images/flygate-architecture_v2.1.0.png) | 200 · 5.2 s · `12efeb74` / 200 · 19.2 s · `5e2d7d44` / Lightning 1회 ReadTimeout 후 재실행 200 · 7.2 s · `78c8987a` |
-| Safety Guard 8B v3 + Content Safety PV 정책 | `assess.py:guard` · `policy_guard` | `#/triage`, `#/skills` | `#/architecture` (Inhibitory Critic) | 200 · 1.6 s · `c4010a57` / 200 · 0.5 s · `cda0506e` |
-| Nemotron 리랭커 | `literature.py:rerank` → `clients.py:nim_rerank` | `#/signals`, `#/triage` | `#/architecture` (Signal Memory) | 200 · 0.3 s · `fc620f5c` |
-| Nemotron 3 Embed 1B | `clients.py:nim_embed` | 평가 기준선 | `#/architecture` (Feature Encoding) | 200 · 0.2 s · `2930f386` |
-| BioNeMo MSA-Search → OpenFold3 | `pipeline/bench/nvidia_call_audit.py:nvcf_call` (원본 응답 `fly_discovery/measurements/nim/`) | `#/d-msa`, `#/d-of3` | 같은 그림 (FlyDiscovery) | 200 · 4.5 s · `2e4f60c3` / 200 · 144.6 s · `a2623953` |
-| BioNeMo DiffDock | `api/_fv/dock.py:dock`, `docking.py:execute` (CLI) | `#/d-diffdock`, `#/cli` | 같은 그림 | 200 · 1.1 s · `748a9d63` + CLI 실행 4건 |
-| BioNeMo Boltz-2 | `nvidia_call_audit.py:nvcf_call` | `#/d-boltz` | 같은 그림 | 200 · 10.3 s · `41a6eab2` |
-| NemoClaw · OpenShell | `agent/policy/flygate.yaml` | `#/agent` | [flygate_agent_diagram_v1.1.0.png](docs/images/flygate_agent_diagram_v1.1.0.png) | 샌드박스 안 `/v1/models` 200 ([agent/evidence/](agent/evidence/)) |
+| Nemotron 3 Super · Ultra · 3.5 Lightning | `api/_fv/assess.py:assess`, `kr.py:intake` → `clients.py:nim_chat` | `#/triage`, `#/korea` | [flygate-architecture_v2.1.0.png](docs/images/flygate-architecture_v2.1.0.png) | 200 · 5.2 s · `12efeb74` / 200 · 19.2 s · `5e2d7d44` / Lightning: one ReadTimeout, then rerun 200 · 7.2 s · `78c8987a` |
+| Safety Guard 8B v3 + Content Safety PV policy | `assess.py:guard` · `policy_guard` | `#/triage`, `#/skills` | `#/architecture` (Inhibitory Critic) | 200 · 1.6 s · `c4010a57` / 200 · 0.5 s · `cda0506e` |
+| Nemotron reranker | `literature.py:rerank` → `clients.py:nim_rerank` | `#/signals`, `#/triage` | `#/architecture` (Signal Memory) | 200 · 0.3 s · `fc620f5c` |
+| Nemotron 3 Embed 1B | `clients.py:nim_embed` | Evaluation baseline | `#/architecture` (Feature Encoding) | 200 · 0.2 s · `2930f386` |
+| BioNeMo MSA-Search → OpenFold3 | `pipeline/bench/nvidia_call_audit.py:nvcf_call` (raw responses in `fly_discovery/measurements/nim/`) | `#/d-msa`, `#/d-of3` | Same diagram (FlyDiscovery) | 200 · 4.5 s · `2e4f60c3` / 200 · 144.6 s · `a2623953` |
+| BioNeMo DiffDock | `api/_fv/dock.py:dock`, `docking.py:execute` (CLI) | `#/d-diffdock`, `#/cli` | Same diagram | 200 · 1.1 s · `748a9d63` + 4 CLI runs |
+| BioNeMo Boltz-2 | `nvidia_call_audit.py:nvcf_call` | `#/d-boltz` | Same diagram | 200 · 10.3 s · `41a6eab2` |
+| NemoClaw · OpenShell | `agent/policy/flygate.yaml` | `#/agent` | [flygate_agent_diagram_v1.1.0.png](docs/images/flygate_agent_diagram_v1.1.0.png) | `/v1/models` 200 from inside the sandbox ([agent/evidence/](agent/evidence/)) |
 
-### 전문가 검토 반영
+### Expert review
 
-현업 약사의 검토 의견 15개를 반영했습니다. 주요 항목은 다음과 같습니다([전체 내역](docs/PHARMACIST_REVIEW.md)).
-- 통계 기준을 넘은 상태를 **SDR**(불균형 보고 신호)로 부르고, 한 글자 등급 대신 **PV 분류**(라벨 상태 × SDR)와 검토 우선순위를 앞에 둡니다.
-- **EMA DME 62개 PT**(MedDRA PT: 이상반응 표준 용어)가 보고되면 점수와 관계없이 사람 검토로 보냅니다.
-- **보고 편향 표시**: 이소트레티노인–염증성장질환은 보고의 94.9%가 변호사 보고라, 변호사 보고를 뺀 민감도 분석(조건을 바꿔도 결과가 유지되는지 보는 분석)을 함께 냅니다.
-- 라벨의 **금기 절은 기재로 세지 않고**, 이상반응은 임상시험과 시판 후를 나눕니다.
-- **국내 15일 규칙**은 중대한 약물이상반응(인과관계 배제 불가)을 기준으로 적용합니다.
-- 주 측정은 **결과 코드를 가린 조건**으로 합니다.
+We incorporated 15 review comments from a practicing pharmacist. The main items are below ([full log, Korean](docs/PHARMACIST_REVIEW.md)).
+- A state that crosses the statistical threshold is called an **SDR** (signal of disproportionate reporting), and the **PV class** (label status × SDR) and review priority come first instead of a one-letter grade.
+- When any of the **62 EMA DME PTs** (MedDRA PT: the preferred term for an adverse reaction in the MedDRA standard terminology) is reported, the case goes to human review regardless of score.
+- **Reporting bias flag**: For isotretinoin–inflammatory bowel disease, 94.9% of reports come from lawyers, so a sensitivity analysis (checking whether results hold when conditions change) excluding lawyer reports is shown alongside.
+- **Mentions in the label's contraindications section are not counted as labeled**, and adverse reactions are split between clinical trials and postmarketing.
+- The **Korean 15-day rule** is applied on the basis of serious adverse drug reactions (causality cannot be ruled out).
+- The primary measurement is made **with outcome codes hidden**.
 
 ## 05 / Inside the workbench
 
 <table>
-<tr><td width="50%"><strong>01 / FlyDiscovery</strong><br><sub>구조·결합·친화도와 주장 검증</sub></td><td width="50%"><strong>02 / FlyVigilance</strong><br><sub>이상사례·검토 경로와 안전성 근거</sub></td></tr>
-<tr><td><a href="docs/images/flydiscovery-workbench_v2.0.0.png"><img src="docs/images/flydiscovery-workbench_v2.0.0.png" width="100%" alt="실제 FlyDiscovery 탐색 워크벤치"></a></td><td><a href="docs/images/flyvigilance-workbench_v2.0.0.png"><img src="docs/images/flyvigilance-workbench_v2.0.0.png" width="100%" alt="실제 FlyVigilance 관제 화면"></a></td></tr>
+<tr><td width="50%"><strong>01 / FlyDiscovery</strong><br><sub>Structure, binding and affinity, with claim verification</sub></td><td width="50%"><strong>02 / FlyVigilance</strong><br><sub>Adverse events, review routes and safety evidence</sub></td></tr>
+<tr><td><a href="docs/images/flydiscovery-workbench_v2.0.0.png"><img src="docs/images/flydiscovery-workbench_v2.0.0.png" width="100%" alt="The actual FlyDiscovery discovery workbench"></a></td><td><a href="docs/images/flyvigilance-workbench_v2.0.0.png"><img src="docs/images/flyvigilance-workbench_v2.0.0.png" width="100%" alt="The actual FlyVigilance control screen"></a></td></tr>
 </table>
 
-<sub>라이브 데모의 실제 화면입니다. 이미지를 클릭하면 원본 크기로 볼 수 있습니다.</sub>
+<sub>Real screens from the live demo. Click an image to view it at full size.</sub>
 
-| 화면 | 내용 |
+| Screen | Contents |
 | --- | --- |
-| 개요 | 두 관문(STEP 1 시판 전 · STEP 2 시판 후)과 데모 약물 니라파립의 흐름 |
-| 후보 탐색 | FlyDiscovery: 후보 비교, 결합 포즈 3D, 주장 검증, 친화도 벤치마크 |
-| 관제 센터 · 사례 분류(트리아지) | 실제 FAERS 사례 440건의 분류 결과를 정답(결과 코드)과 나란히 재생하고, 한 건을 골라 반사 판단 → 경로 → Nemotron 숙고 → 크리틱까지 실제 API로 돌립니다 |
-| 국내 보고 · 인과성 | 국내 서식 구조화(Nemotron)와 한국형 인과성 평가 알고리즘 ver 2.0 |
-| 신호 연구실 · 신호 타임머신 | SDR 순위, PV 분류 카드, FDA 조치 8건의 분기별 재계산 |
-| 검증 · 벤치마크 | 공개 참조 세트 ROC(민감도–오경보율 곡선), 결과 코드를 가린 비교 실험 |
-| 에이전트 구성 | OpenShell 정책, OpenClaw 작업 공간, 스킬 |
+| Overview | The two gates (STEP 1 pre-market · STEP 2 post-market) and the flow of the demo drug niraparib |
+| Candidate discovery | FlyDiscovery: candidate comparison, 3D binding poses, claim verification, affinity benchmark |
+| Control center · case triage | Replays the triage results for 440 real FAERS cases side by side with the ground truth (outcome codes), and runs a chosen case through reflex judgment → routing → Nemotron deliberation → critic on the real API |
+| Korean reporting · causality | Korean domestic form structuring (Nemotron) and the Korean causality assessment algorithm ver 2.0 |
+| Signal lab · signal time machine | SDR rankings, PV class cards, and quarter-by-quarter recalculation for 8 FDA actions |
+| Validation · benchmarks | ROC (sensitivity versus false-alarm rate curve) on public reference sets, and the comparison experiment with outcome codes hidden |
+| Agent setup | OpenShell policy, OpenClaw workspace, skills |
 
-MaleCNS 초파리 커넥텀(뇌 뉴런 연결 배선도, 뉴런 49,244개) 화면은 에이전트의 라우팅 위상을 시각화한 것입니다.
+The MaleCNS fruit fly connectome screen (the wiring diagram of neuron-to-neuron connections in the brain, 49,244 neurons) visualizes the agent's routing topology.
 
 ## 06 / Meet the team
 
-면역학, 바이오 데이터, 의료영상 AI, 약학, 에이전트 개발의 관점을 하나의 검토 흐름으로 연결합니다.
+We bring together immunology, bio data, medical imaging AI, pharmacy and agent development into a single review flow.
 
 <table>
 <tr>
-<td align="center" width="20%"><a href="https://github.com/kakyungkim"><img src="https://avatars.githubusercontent.com/u/84395053?v=4" width="88" alt="Ka-Kyung Kim"><br><strong>김가경</strong><br>Ka-Kyung Kim</a><br><sub>TEAM COORDINATION<br>PV EVIDENCE</sub></td>
-<td align="center" width="20%"><a href="https://github.com/dr-jun"><img src="https://avatars.githubusercontent.com/u/55944204?v=4" width="88" alt="Seong-Jun Kang"><br><strong>강성준</strong><br>Seong-Jun Kang</a><br><sub>INTEGRATION<br>FLYVIGILANCE</sub></td>
-<td align="center" width="20%"><a href="https://github.com/Geongyu"><img src="https://avatars.githubusercontent.com/u/37532168?v=4" width="88" alt="Geon-Gyu LEE"><br><strong>이건규</strong><br>Geon-Gyu LEE</a><br><sub>FLYDISCOVERY<br>AI & INTERFACE</sub></td>
-<td align="center" width="20%"><a href="https://github.com/ybaeus"><img src="https://avatars.githubusercontent.com/u/47170687?v=4" width="88" alt="Yeji Bae"><br><strong>배예지</strong><br>Yeji Bae</a><br><sub>AGENT WORKFLOWS<br>PV EXTENSION</sub></td>
-<td align="center" width="20%"><a href="https://github.com/YMYDGenie"><img src="https://avatars.githubusercontent.com/u/133306595?v=4" width="88" alt="Eunjin Jeon"><br><strong>전은진</strong><br>Eunjin Jeon</a><br><sub>PHARMACY<br>DOMAIN REVIEW</sub></td>
+<td align="center" width="20%"><a href="https://github.com/kakyungkim"><img src="https://avatars.githubusercontent.com/u/84395053?v=4" width="88" alt="Ka-Kyung Kim"><br><strong>Ka-Kyung Kim</strong><br>김가경</a><br><sub>TEAM COORDINATION<br>PV EVIDENCE</sub></td>
+<td align="center" width="20%"><a href="https://github.com/dr-jun"><img src="https://avatars.githubusercontent.com/u/55944204?v=4" width="88" alt="Seong-Jun Kang"><br><strong>Seong-Jun Kang</strong><br>강성준</a><br><sub>INTEGRATION<br>FLYVIGILANCE</sub></td>
+<td align="center" width="20%"><a href="https://github.com/Geongyu"><img src="https://avatars.githubusercontent.com/u/37532168?v=4" width="88" alt="Geon-Gyu LEE"><br><strong>Geon-Gyu LEE</strong><br>이건규</a><br><sub>FLYDISCOVERY<br>AI & INTERFACE</sub></td>
+<td align="center" width="20%"><a href="https://github.com/ybaeus"><img src="https://avatars.githubusercontent.com/u/47170687?v=4" width="88" alt="Yeji Bae"><br><strong>Yeji Bae</strong><br>배예지</a><br><sub>AGENT WORKFLOWS<br>PV EXTENSION</sub></td>
+<td align="center" width="20%"><a href="https://github.com/YMYDGenie"><img src="https://avatars.githubusercontent.com/u/133306595?v=4" width="88" alt="Eunjin Jeon"><br><strong>Eunjin Jeon</strong><br>전은진</a><br><sub>PHARMACY<br>DOMAIN REVIEW</sub></td>
 </tr>
 </table>
 
 | Member | Background | Contribution to FlyGate |
 | :--- | :--- | :--- |
-| **김가경** · [@kakyungkim](https://github.com/kakyungkim) | 바이오 데이터 분석 · 혈중 암세포 및 신약개발 바이오마커 분석 경험 | FlyVigilance 개발 · 팀 조율과 제출 기획 · 약물감시 근거 설계 · 보고서 양식 매핑과 근거 등급 규칙 |
-| **강성준** <sup><a href="https://kangseongjun.com" title="강성준 개인 웹사이트">↗</a></sup> · [@dr-jun](https://github.com/dr-jun) | 단일세포·공간오믹스 · 신약 후보 평가 · 『AI 신약개발 실전가이드』 출간 | FlyVigilance, FlyDiscovery 개발 · 데이터·평가 파이프라인 · 두 모듈 통합과 시각화 · FDDD(초파리 커넥텀 시각화 템플릿) 개발 ([https://github.com/dr-jun/FDDD](https://github.com/dr-jun/FDDD)) |
-| **이건규** <sup><a href="https://geongyu.github.io/" title="이건규 개인 웹사이트">↗</a></sup> · [@Geongyu](https://github.com/Geongyu) | AI researcher · 병리·영상의학 및 오믹스를 결합한 예후·약물 반응 예측 | FlyDiscovery 개발 · 탐색 워크벤치와 사용자 인터페이스 개선 |
-| **배예지** · [@ybaeus](https://github.com/ybaeus) | 병원 데이터 사이언티스트 · 멀티오믹스·공간·이미지 데이터 | FlyVigilance 개발 · Jev 기반 약물감시 확장 · 문헌 검토 흐름 설계 · 약사 피드백 반영 |
-| **전은진** · [@YMYDGenie](https://github.com/YMYDGenie) | 약사 · 약사를 위한 AI 제품 개발 | FlyVigilance 개발 · 약학 관점의 요구사항 검토 · 이상사례·국내 보고 사례 조사 · 워크플로 자문 |
+| **Ka-Kyung Kim** · [@kakyungkim](https://github.com/kakyungkim) | Bio data analysis · experience analyzing circulating tumor cells and drug development biomarkers | FlyVigilance development · team coordination and submission planning · pharmacovigilance evidence design · report form mapping and evidence grading rules |
+| **Seong-Jun Kang** <sup><a href="https://kangseongjun.com" title="Seong-Jun Kang's personal website">↗</a></sup> · [@dr-jun](https://github.com/dr-jun) | Single-cell and spatial omics · drug candidate evaluation · author of *AI Drug Discovery: A Practical Guide* (Korean) | FlyVigilance and FlyDiscovery development · data and evaluation pipelines · integration and visualization of both modules · developer of FDDD (a fruit fly connectome visualization template) ([https://github.com/dr-jun/FDDD](https://github.com/dr-jun/FDDD)) |
+| **Geon-Gyu LEE** · [@Geongyu](https://github.com/Geongyu) | AI researcher · prognosis and drug response prediction combining pathology, radiology and omics | FlyDiscovery development · discovery workbench and user interface improvements |
+| **Yeji Bae** · [@ybaeus](https://github.com/ybaeus) | Hospital data scientist · multi-omics, spatial and imaging data | FlyVigilance development · Jev-based pharmacovigilance extension · literature review flow design · incorporation of pharmacist feedback |
+| **Eunjin Jeon** · [@YMYDGenie](https://github.com/YMYDGenie) | Pharmacist · building AI products for pharmacists | FlyVigilance development · requirements review from a pharmacy perspective · research on adverse event and Korean domestic reporting cases · workflow advice |
 
 ## 07 / Build & run
 
 ### flygate CLI
 
-`flygate`만 실행하면 대화형 CLI가 열립니다. 자연어로 요청하거나 `/discover parp1`처럼 슬래시 명령을 입력하고, 실행 내용을 승인한 뒤 결과와 근거 ID를 확인합니다. 일반 터미널에서는 `flygate discover parp1`처럼 실행해 JSON을 받을 수 있습니다.
+Running `flygate` on its own opens the interactive CLI. Make a request in natural language or type a slash command such as `/discover parp1`, approve what will be run, then review the results and evidence IDs. From a regular terminal you can run `flygate discover parp1` and get JSON back.
 
-[**실제 화면·24초 동작 데모·설치 튜토리얼 ↗**](https://flygate.kr/#/cli)
+[**Real screens · 24-second demo · installation tutorial ↗**](https://flygate.kr/#/cli)
 
-<a href="https://flygate.kr/#/cli"><img src="web/public/media/cli/v2.0.0/01-start.png" width="100%" alt="실제 FlyGate CLI 시작 화면: 블록 로고, 초파리, 분석·채팅 슬래시 명령과 입력창"></a>
+<a href="https://flygate.kr/#/cli"><img src="web/public/media/cli/v2.0.0/01-start.png" width="100%" alt="The actual FlyGate CLI start screen: block logo, fruit fly, analysis and chat slash commands, and the input box"></a>
 
-채팅창의 `/login`에서 NVIDIA 키와 선택 사항인 Jev 키를 숨김 입력으로 설정합니다. `/help`는 사용법, `/last`는 전체 결과, `/clear`는 대화 초기화, `/exit`는 종료입니다.
+Use `/login` in the chat to enter your NVIDIA key and the optional Jev key with hidden input. `/help` shows usage, `/last` shows the full result, `/clear` resets the conversation, and `/exit` quits.
 
-<p align="center"><a href="https://flygate.kr/#/cli"><img src="docs/images/cli_install_v1.0.0.png" width="100%" alt="새로 클론한 Project-FlyGate 저장소에서 install_flygate.sh 를 실행하고 flygate --help 로 하위 명령 9개를 확인한 실제 터미널 화면"></a></p>
-<p align="center"><sub>빈 임시 폴더에 저장소를 새로 클론해 설치 스크립트와 <code>flygate --help</code>를 실제로 실행한 화면입니다(2026-09-28). triage · grade · critic · discover --live · kr-causality · watch의 실제 실행 화면은 <a href="https://flygate.kr/#/cli">대시보드 FlyGate Agent CLI 페이지</a>에서 크게 볼 수 있습니다.</sub></p>
-
-**필요한 것**
-
-| 항목 | 내용 |
-|---|---|
-| 운영체제 | macOS · Linux · Windows는 WSL(설치 스크립트가 bash와 심볼릭 링크를 씁니다) |
-| Python | 3.10 이상 |
-| NVIDIA API 키 | 필수. [build.nvidia.com](https://build.nvidia.com/settings/api-keys)에서 발급합니다 |
-| TypeSafe API 키 | 선택. 없으면 판단이 필요한 명령은 '사람 확인'으로 돌립니다 |
-
-키는 `flygate` 실행 후 `/login`으로 넣거나(운영체제 보안 저장소에 저장), [.env.example](.env.example)을 `.env`로 복사해 채웁니다.
+<p align="center"><a href="https://flygate.kr/#/cli"><img src="docs/images/cli_install_v1.0.0.png" width="100%" alt="A real terminal running install_flygate.sh in a freshly cloned Project-FlyGate repository and listing nine subcommands with flygate --help"></a></p>
+<p align="center"><sub>The install script and <code>flygate --help</code> actually run after a fresh clone into an empty temporary folder (2026-09-28). Real run screens for triage · grade · critic · discover --live · kr-causality · watch can be viewed at full size on the <a href="https://flygate.kr/#/cli">FlyGate Agent CLI page of the dashboard</a>.</sub></p>
 
 ```bash
 git clone https://github.com/Team-FlyGate/Project-FlyGate && cd Project-FlyGate
-./scripts/install_flygate.sh              # .venv 생성, 의존성 설치, ~/.local/bin/flygate 연결
-flygate                                  # 대화형 CLI 시작 · /login으로 키 설정
+# Requires macOS / Linux / Windows WSL, Python 3.10+, and an NVIDIA API key (TypeSafe key optional). See .env.example.
+./scripts/install_flygate.sh              # creates .venv, installs dependencies, links ~/.local/bin/flygate
+flygate                                  # starts the interactive CLI · set keys with /login
 
-# 아래는 일반 터미널에서 바로 실행하는 명령입니다.
+# The commands below run directly from a regular terminal.
 
-flygate discover parp1                    # STEP 1: BioNeMo NIM 실측과 크리틱 판정
-flygate signals NIRAPARIB                 # 불균형 지표 상위 반응 (SQL 추출본)
-flygate grade NIRAPARIB thrombocytopenia  # PV 분류 후보: 라벨 절 + SDR + 문헌(리랭커)
-flygate triage agent/examples/case_niraparib.json      # 반사 트리아지 7문항 + 결정 정책
-flygate critic agent/examples/claims_niraparib.json    # 크리틱 3단 + PV 정책 가드
-flygate kr-causality agent/examples/kr_report.txt --route   # 국내 보고 구조화 + 한국형 인과성
-flygate watch                             # 하트비트 · cron 점검 (제출하지 않습니다)
+flygate discover parp1                    # STEP 1: BioNeMo NIM measurements and critic verdicts
+flygate signals NIRAPARIB                 # top reactions by disproportionality (SQL extract)
+flygate grade NIRAPARIB thrombocytopenia  # PV class candidate: label section + SDR + literature (reranker)
+flygate triage agent/examples/case_niraparib.json      # 7-question reflex triage + decision policy
+flygate critic agent/examples/claims_niraparib.json    # three-stage critic + PV policy guard
+flygate kr-causality agent/examples/kr_report.txt --route   # Korean report structuring + Korean causality
+flygate watch                             # heartbeat · cron check (does not submit anything)
 ```
 
-OpenShell 샌드박스 배포는 `agent/deploy_nemoclaw.sh worker|assistant`, 점검은 `agent/openshell_smoke.sh`로 합니다([docs/AGENT.md](docs/AGENT.md)).
+Deploy to the OpenShell sandbox with `agent/deploy_nemoclaw.sh worker|assistant` and check it with `agent/openshell_smoke.sh` ([docs/AGENT.md](docs/AGENT.md)).
 
-### 로컬 실행과 검증
+### Local run and validation
 
 ```bash
-# 데이터: 빌드된 FAERS 웨어하우스(DuckDB)를 릴리스에서 받습니다 (zstd 필요)
+# Data: download the prebuilt FAERS warehouse (DuckDB) from the release (requires zstd)
 ./scripts/fetch_data.sh
 
-# 키 (.env, 커밋하지 않습니다)
-cp .env.example .env                      # NVIDIA_API_KEY(필수) · TYPESAFE_API_KEY(선택)를 채웁니다
-.venv/bin/python scripts/check_models.py  # 설정된 NVIDIA 모델이 이 키로 실제 응답하는지 점검
+# Keys (.env, never committed)
+TYPESAFE_API_KEY=...
+NVIDIA_API_KEY=nvapi-...
 
-# 대시보드와 API
+# Dashboard and API
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt duckdb pandas pyarrow numpy scipy uvicorn pytest
 .venv/bin/python -m uvicorn api.index:app --port 8000
 cd web && npm install && npm run dev          # http://localhost:5173
 
-# OpenShell 샌드박스 스모크
+# OpenShell sandbox smoke test
 ./agent/openshell_smoke.sh
 
-# 테스트와 평가
-.venv/bin/python -m pytest -q tests          # 오프라인 188개
-FV_CALL_LOG=data/logs/x.jsonl .venv/bin/python pipeline/bench/nvidia_call_audit.py   # NVIDIA 호출 감사(키 필요)
+# Tests and evaluation
+.venv/bin/python -m pytest -q tests          # 188 offline tests
+FV_CALL_LOG=data/logs/x.jsonl .venv/bin/python pipeline/bench/nvidia_call_audit.py   # NVIDIA call audit (key required)
 .venv/bin/python pipeline/refsets/evaluate.py
 FV_CACHE_DIR=data/cache/api .venv/bin/python pipeline/bench/ablation.py
 ```
 
-처음부터 재현하는 절차(FAERS 55개 분기 적재, 참조 세트, 구형 AERS)는 [docs/EVALUATION.md](docs/EVALUATION.md)의 각 절 끝에 있습니다.
+Steps to reproduce everything from scratch (loading 55 FAERS quarters, reference sets, legacy AERS) are at the end of each section of [docs/EVALUATION.md](docs/EVALUATION.md) (Korean).
 
-### 저장소 구조
+### Repository layout
 
-| 경로 | 내용 |
+| Path | Contents |
 | --- | --- |
-| `agent/` | OpenClaw 작업 공간, `flygate` CLI, OpenShell 정책, 스모크 기록 |
-| `fly_discovery/` | STEP 1 FlyDiscovery 화면과 NIM 실측 원본 |
-| `api/_fv/` | STEP 2 FlyVigilance 핵심 모듈(트리아지, 라벨, 통계, 문헌, 평가, 크리틱, 국내 모드) |
-| `pipeline/` | FAERS 웨어하우스, 참조 세트 검증, 벤치마크 |
-| `skills/` | NVIDIA Agent Skills 형식의 역량 11개 |
-| `web/` | 라이브 대시보드(React + Vite) |
-| `docs/` | 평가 보고서, 아키텍처, 에이전트 구성, 약사 검토 반영 |
+| `agent/` | OpenClaw workspace, `flygate` CLI, OpenShell policy, smoke test records |
+| `fly_discovery/` | STEP 1 FlyDiscovery screens and raw NIM measurements |
+| `api/_fv/` | STEP 2 FlyVigilance core modules (triage, label, statistics, literature, assessment, critic, Korean mode) |
+| `pipeline/` | FAERS warehouse, reference set validation, benchmarks |
+| `skills/` | 11 capabilities in NVIDIA Agent Skills format |
+| `web/` | Live dashboard (React + Vite) |
+| `docs/` | Evaluation report, architecture, agent setup, pharmacist review log |
 
 ## 08 / Sources & license
 
-- **FDA FAERS / AERS** 공개 분기 데이터. 자발 보고는 인과관계를 증명하지 않습니다.
-- **openFDA**(FDA 공개 데이터 조회 API), **DailyMed**(미국 약 라벨 원문 사이트), **PubMed E-utilities**(PubMed 조회 API), **RCSB PDB**(단백질 3차원 구조 공개 데이터베이스), **ChEMBL**
-- **참조 세트**: OMOP(Ryan et al. 2013), EU-ADR(Coloma et al. 2013) — OHDSI MethodEvaluation, Apache-2.0 · Time-indexed reference standard(Harpaz et al. 2014) — CC0
-- **EMA Designated Medical Events** 목록(EMA/326038/2020)
-- **MaleCNS v1.0 커넥텀**: Janelia FlyEM · Cambridge Drosophila Connectomics Group, CC-BY 4.0 (https://male-cns.janelia.org)
-- **팀 선행 저장소**: [Team-FlyGate/korea-agentic-hackathon-2026](https://github.com/Team-FlyGate/korea-agentic-hackathon-2026) (과잉해석 규칙 원본, 측정 스크립트, NAT(NVIDIA NeMo Agent Toolkit) 워크플로, OpenShell 정책, 1-6과 7절의 참조 세트 검증 코드)
+- **FDA FAERS / AERS** public quarterly data. Spontaneous reports do not prove causation.
+- **openFDA** (FDA's public data API), **DailyMed** (the site for full U.S. drug label text), **PubMed E-utilities** (the PubMed query API), **RCSB PDB** (the public database of 3D protein structures), **ChEMBL**
+- **Reference sets**: OMOP (Ryan et al. 2013), EU-ADR (Coloma et al. 2013) — OHDSI MethodEvaluation, Apache-2.0 · Time-indexed reference standard (Harpaz et al. 2014) — CC0
+- **EMA Designated Medical Events** list (EMA/326038/2020)
+- **MaleCNS v1.0 connectome**: Janelia FlyEM · Cambridge Drosophila Connectomics Group, CC-BY 4.0 (https://male-cns.janelia.org)
+- **Team's prior repository**: [Team-FlyGate/korea-agentic-hackathon-2026](https://github.com/Team-FlyGate/korea-agentic-hackathon-2026) (original overinterpretation rules, measurement scripts, NAT (NVIDIA NeMo Agent Toolkit) workflow, OpenShell policy, reference set validation code for sections 1-6 and 7)
 
-코드는 Apache-2.0입니다.
+The code is licensed under Apache-2.0.
 
-## 09 / Glossary · 용어 풀이
+## 09 / Glossary
 
-이 문서에 나오는 주요 약어와 전문 용어를 풉니다. 대시보드의 [용어 풀이 페이지](https://flygate.kr/#/glossary)에서는 모든 용어를 검색할 수 있고, 본문 용어에 마우스를 올리면 풀이가 뜹니다.
+Key acronyms and technical terms used in this document. On the dashboard's [glossary page](https://flygate.kr/#/glossary) you can search every term, and hovering over a term in the text shows its explanation.
 
-| 용어 | 풀이 |
+| Term | Explanation |
 | --- | --- |
-| PV (약물감시) | 허가된 약을 쓰는 동안 생기는 이상사례를 모으고 평가해 위험을 찾아내는 일입니다 |
-| 이상사례 · ICSR | 이상사례는 약을 쓴 뒤 생긴 모든 좋지 않은 일입니다. ICSR(개별 이상사례 보고)은 환자 한 명의 이상사례 한 건을 적은 보고서입니다 |
-| FAERS | 미국 FDA 이상사례 보고 시스템입니다. 의료인·환자·제약사가 낸 보고를 분기마다 공개합니다. 구형 AERS는 2012년까지 쓰던 이전 시스템입니다 |
-| 트리아지 (사례 분류) | 들어온 보고가 얼마나 급한지 가려 처리 경로를 정하는 첫 단계입니다. 응급실의 환자 분류와 같은 일입니다 |
-| 중대성 | 사망, 생명 위협, 입원, 장애, 선천 기형처럼 결과가 심각한 사례인지 여부입니다. 증상의 세기(심각도)와는 다른 개념입니다 |
-| 라벨 · 예측성 | 라벨(허가사항)은 규제기관이 허가한 약의 공식 설명서입니다. 예측성은 그 반응이 라벨에 이미 적혀 있는지 여부이며, 적혀 있지 않으면 "예상하지 못한" 반응입니다 |
-| 신속보고 | 중요한 사례를 정해진 기한(보통 15일) 안에 규제기관에 보고하는 의무입니다 |
-| SDR (불균형 보고 신호) | 특정 약·이상반응 조합이 다른 약보다 유난히 많이 보고되는 통계 신호입니다. 검토를 시작할 이유이지 검증된 신호나 인과의 증거가 아닙니다 |
-| PRR · ROR | PRR(비례 보고 비)과 ROR(보고 오즈비)은 이 약에서 그 반응이 보고된 비율을 다른 약과 비교한 값입니다. 보고 비율이지 발생률이 아닙니다 |
-| ROR₀₂₅ · IC₀₂₅ | 각각 보고 오즈비와 정보 성분(관측 보고 수가 기대치보다 얼마나 많은지 나타낸 베이지안 지표)의 95% 신뢰구간 하한입니다 |
-| 3중 기준 | Evans 기준(PRR ≥ 2, χ² ≥ 4, 함께 보고된 사례 3건 이상), ROR₀₂₅ > 1, IC₀₂₅ > 0을 모두 넘는 경우입니다. 이 프로젝트의 SDR 판정 기준입니다 |
-| PV 분류 | 라벨 기재 여부와 SDR 여부를 조합해 검토 우선순위를 매긴 분류입니다. 모두 "후보"이며 최종 분류는 허가권자와 규제기관이 정합니다 |
-| ICH · 최소 4요소 | ICH(의약품 국제조화위원회)가 정한 유효한 보고의 최소 조건입니다. 확인 가능한 보고자, 환자, 의심 약, 이상사례가 있어야 합니다 |
-| EMA DME | EMA(유럽의약품청)가 드물지만 심각해서 한 건만 보고돼도 살펴봐야 한다고 지정한 이상반응 목록입니다 |
-| MedDRA PT | 이상반응 이름을 통일한 국제 의학 용어집(MedDRA)의 대표 용어(PT)입니다 |
-| AUC · ROC | AUC(판별 정확도)는 양성과 음성을 얼마나 잘 가르는지 나타내는 0~1 점수로, 0.5는 무작위, 1은 완벽입니다. ROC는 민감도와 오경보율을 그린 곡선입니다 |
-| 민감도 · PPV | 민감도는 실제 양성 중 잡아낸 비율, PPV(양성 예측도)는 양성으로 판정한 것 가운데 실제 양성의 비율입니다 |
-| McNemar 검정 · p값 | McNemar는 같은 사례에 두 방법을 적용해 비교하는 짝지은 비교 검정입니다. p값은 실제로 차이가 없다고 가정할 때 이만한 차이가 우연히 나올 확률입니다 |
-| 비자기회귀 판단 모델 | 글을 한 글자씩 생성하지 않고 정해진 질문에 대한 확률을 한 번에 돌려주는 모델입니다. 그래서 빠르고 쌉니다. 이 프로젝트는 TypeSafe AI의 Jev를 씁니다 |
-| System-2 (숙고 단계) | 빠른 반사 판단으로 부족한 사례만 올려, NVIDIA Nemotron이 근거를 모아 평가 메모를 쓰는 단계입니다 |
-| 근거 ID · 크리틱 | 근거 ID는 주장이 기댄 자료(통계 행, 라벨 절, 논문)의 고유 식별자입니다. 크리틱은 근거 ID 실재, 숫자 일치, 과잉해석을 검사해 근거를 넘는 주장을 반려합니다 |
-| 과잉해석 | 숫자와 출처는 맞는데 결론이 근거가 허락하는 범위를 넘는 주장입니다. 예: "PRR이 높으니 이 환자에게 인과가 있다" |
-| NIM · Nemotron | NIM(NVIDIA 추론 마이크로서비스)은 AI 모델을 표준 API로 바로 부를 수 있게 포장한 서비스이고, Nemotron은 NVIDIA의 언어 모델 계열입니다 |
-| NemoClaw · OpenShell · OpenClaw | OpenClaw는 에이전트 실행 틀(하네스), OpenShell은 정책이 허용한 네트워크·파일·시스템 호출만 통과시키는 샌드박스, NemoClaw는 둘을 한 벌로 배포하는 NVIDIA 구성입니다 |
-| deny-by-default · Landlock | deny-by-default는 밖으로 나가는 연결을 기본으로 모두 막고 목록에 적은 호스트만 여는 방식입니다. Landlock은 읽고 쓸 수 있는 파일 경로를 제한하는 리눅스 보안 기능입니다 |
-| 하트비트 · cron | 하트비트는 에이전트가 정해진 간격으로 점검 목록을 스스로 확인하는 작업이고, cron은 정해진 시각에 명령을 자동 실행하는 예약 도구입니다 |
-| 도킹 · 재도킹 · 포즈 | 도킹은 약물 분자가 단백질 결합 자리에 붙는 모양을 계산으로 맞춰 보는 일이고, 포즈는 그 위치와 자세 하나입니다. 재도킹은 결정 구조의 원래 약물을 빼고 다시 도킹해 제자리를 찾는지 보는 대조 실험입니다 |
-| MSA · pLDDT | MSA(상동 서열 정렬)는 진화적으로 닮은 단백질 서열을 모아 줄 맞춘 것입니다. pLDDT(구조 예측 신뢰도)는 구조 예측 모델이 아미노산마다 매기는 0~100 신뢰도입니다 |
-| RMSD · Å | RMSD는 예측한 원자 위치가 실험으로 푼 결정 구조와 평균 몇 Å 떨어졌는지입니다. 1 Å은 0.1 나노미터이며, 2 Å 이하면 보통 맞았다고 봅니다 |
-| Spearman ρ · ChEMBL · PDB | Spearman ρ(순위 상관)는 예측 순위와 실측 순위가 얼마나 같이 움직이는지 나타냅니다. ChEMBL은 화합물 실험 활성값을, PDB는 단백질 3차원 구조를 모은 공개 데이터베이스입니다 |
+| PV (pharmacovigilance) | Collecting and evaluating adverse events that occur while approved drugs are in use, to find risks |
+| Adverse event · ICSR | An adverse event is anything harmful that happens after taking a drug. An ICSR (individual case safety report) documents one adverse event in one patient |
+| FAERS | The U.S. FDA Adverse Event Reporting System. Reports from healthcare professionals, patients and manufacturers are published every quarter. Legacy AERS is the earlier system used through 2012 |
+| Triage (case sorting) | The first step that sorts incoming reports by urgency and assigns a handling route, much like patient triage in an emergency room |
+| Seriousness | Whether a case has a severe outcome such as death, life threat, hospitalization, disability or congenital anomaly. This is different from how intense a symptom is (severity) |
+| Label · expectedness | The label (prescribing information) is the official document for a drug approved by the regulator. Expectedness is whether the reaction is already listed on the label; if it is not, the reaction is "unexpected" |
+| Expedited reporting | The obligation to report important cases to the regulator within a fixed deadline (usually 15 days) |
+| SDR (signal of disproportionate reporting) | A statistical signal that a drug–reaction pair is reported unusually often compared with other drugs. It is a reason to start a review, not a validated signal or evidence of causation |
+| PRR · ROR | PRR (proportional reporting ratio) and ROR (reporting odds ratio) compare how often a reaction is reported for this drug versus other drugs. They are reporting ratios, not incidence rates |
+| ROR₀₂₅ · IC₀₂₅ | The lower bounds of the 95% confidence intervals of the reporting odds ratio and the information component (a Bayesian measure of how far observed reports exceed the expected count), respectively |
+| Triple criterion | Passing all of the Evans criteria (PRR ≥ 2, χ² ≥ 4, at least 3 co-reported cases), ROR₀₂₅ > 1 and IC₀₂₅ > 0. This is the project's SDR threshold |
+| PV class | A review priority combining whether a reaction is on the label and whether it has an SDR. Every class is a "candidate"; the final classification is decided by the marketing authorization holder and the regulator |
+| ICH · four minimum elements | The minimum conditions for a valid report set by the ICH (International Council for Harmonisation): an identifiable reporter, patient, suspect drug and adverse event |
+| EMA DME | The list of adverse reactions that the EMA (European Medicines Agency) designates as rare but serious enough to examine even from a single report |
+| MedDRA PT | A preferred term (PT) in MedDRA, the international medical terminology that standardizes adverse reaction names |
+| AUC · ROC | AUC (area under the curve) is a 0–1 score of how well positives and negatives are separated; 0.5 is random and 1 is perfect. ROC is the curve of sensitivity against false-alarm rate |
+| Sensitivity · PPV | Sensitivity is the share of true positives that are caught; PPV (positive predictive value) is the share of positive calls that are truly positive |
+| McNemar test · p-value | McNemar is a paired comparison test that applies two methods to the same cases. The p-value is the probability of a difference this large arising by chance if there were truly no difference |
+| Non-autoregressive judgment model | A model that returns the probabilities for a fixed set of questions in one pass instead of generating text token by token, which makes it fast and inexpensive. This project uses Jev by TypeSafe AI |
+| System-2 (deliberative stage) | The stage where only cases that fast reflex judgment cannot settle are escalated, and NVIDIA Nemotron gathers evidence and writes an assessment memo |
+| Evidence ID · critic | An evidence ID uniquely identifies a source a claim relies on (a statistics row, a label section, a paper). The critic checks that evidence IDs exist, that numbers match and that there is no overinterpretation, and rejects claims that go beyond the evidence |
+| Overinterpretation | A claim whose numbers and sources are right but whose conclusion goes beyond what the evidence allows. Example: "The PRR is high, so the drug caused this patient's reaction" |
+| NIM · Nemotron | NIM (NVIDIA Inference Microservices) packages AI models so they can be called directly through a standard API; Nemotron is NVIDIA's family of language models |
+| NemoClaw · OpenShell · OpenClaw | OpenClaw is the agent harness, OpenShell is the sandbox that lets through only the network, file and system calls its policy allows, and NemoClaw is the NVIDIA stack that deploys the two together |
+| deny-by-default · Landlock | Deny-by-default blocks all outbound connections by default and opens only the hosts on an allow list. Landlock is a Linux security feature that restricts which file paths can be read or written |
+| Heartbeat · cron | A heartbeat is a task in which the agent checks its own checklist at fixed intervals; cron is a scheduler that runs commands automatically at set times |
+| Docking · redocking · pose | Docking computationally fits how a drug molecule sits in a protein's binding site, and a pose is one such position and orientation. Redocking is a control experiment that removes the original drug from the crystal structure and docks it again to see whether it finds its place |
+| MSA · pLDDT | An MSA (multiple sequence alignment) collects and aligns evolutionarily related protein sequences. pLDDT (predicted local distance difference test) is the 0–100 confidence score a structure prediction model assigns to each amino acid |
+| RMSD · Å | RMSD (root-mean-square deviation) is the average distance, in Å, between predicted atom positions and the experimentally solved crystal structure. 1 Å (ångström) is 0.1 nanometer, and 2 Å or less is usually considered correct |
+| Spearman ρ · ChEMBL · PDB | Spearman ρ (rank correlation) shows how closely predicted and measured rankings move together. ChEMBL collects experimental compound activities and PDB (Protein Data Bank) collects 3D protein structures; both are public databases |
+| MFDS · WHO-UMC | MFDS (Ministry of Food and Drug Safety) is Korea's drug regulator; its reporting forms and 15-day rule define the Korean mode. WHO-UMC (World Health Organization – Uppsala Monitoring Centre) causality categories are the international scale for judging how likely a drug caused a reaction. FlyGate reports the WHO-UMC category and the Korean causality algorithm grade side by side and never converts one into the other |
 
 ---
 
-<p align="center"><strong>FlyDiscovery + FlyVigilance = FlyGate</strong><br>분자에서 환자까지, 추론보다 근거가 먼저.<br><sub>From molecule to patient — evidence before inference.</sub></p>
+<p align="center"><strong>FlyDiscovery + FlyVigilance = FlyGate</strong><br>From molecule to patient, evidence before inference.<br><sub>분자에서 환자까지, 추론보다 근거가 먼저.</sub></p>
